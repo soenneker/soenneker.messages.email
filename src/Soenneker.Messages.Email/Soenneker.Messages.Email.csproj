@@ -46,8 +46,8 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Enums.Email.Format" Version="11.0.140" />
-        <PackageReference Include="Soenneker.Enums.Email.Priority" Version="11.0.140" />
+        <PackageReference Include="Soenneker.Enums.Email.Format" Version="11.0.142" />
+        <PackageReference Include="Soenneker.Enums.Email.Priority" Version="11.0.141" />
         <PackageReference Include="Soenneker.Messages.Base" Version="11.0.1254" />
     </ItemGroup>
 </Project>
